@@ -14,6 +14,6 @@ Especially when you get something like this: **params->dsi.data_format.format = 
 
 That single line was spit out by Ghidra and cost me a good ~5 hours trying to figure out why I only got weird lines on the phone's screen. No crap it made weird useless lines, two different RGB formats were selected at the same time!
 
-Anyway make sure to apply the patch files to mt65xx.h and mt65xx.c (both located in drivers/misc/mediatek/lcm/).
+Anyway make sure to apply the patch files to mt65xx.h and mt65xx.c (both located in drivers/misc/mediatek/lcm/). Based off of halamix2's MT6739 kernel source: https://github.com/halamix2/linux-nokia-ant/tree/linux-4.14.186-hmd-3.13b
 
 No I am not going to do the same for the phone's cameras. _Maybe_ the other three LCM drivers inside the phone if I'm feeling particularly self loathing in the future.
