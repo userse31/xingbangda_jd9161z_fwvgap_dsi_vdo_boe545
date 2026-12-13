@@ -1,0 +1,15 @@
+1314,1319d1313
+< 
+< //Again, the same thing with jmpfbmx via proxy of DeepSeek calling my ass out lol.
+< #if defined(XINGBANGDA_JD9161Z_FWVGAP_DSI_VDO_BOE545)
+< 	&xingbangda_jd9161z_fwvgap_dsi_vdo_boe545_lcm_drv,
+< #endif
+< 
+1409,1411c1403,1405
+< unsigned int lcm_count = sizeof(lcm_driver_list) / sizeof(struct LCM_DRIVER *);
+< //LCM_COMPILE_ASSERT(sizeof(lcm_driver_list) / sizeof(struct LCM_DRIVER *) != 0);
+< //LCM_COMPILE_ASSERT(0 != sizeof(lcm_driver_list) / sizeof(LCM_DRIVER *));
+---
+> unsigned int lcm_count =
+> 	sizeof(lcm_driver_list) / sizeof(struct LCM_DRIVER *);
+> LCM_COMPILE_ASSERT(sizeof(lcm_driver_list) / sizeof(struct LCM_DRIVER *) != 0);
